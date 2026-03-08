@@ -2,7 +2,7 @@
 
 # Hi, I'm Vineeth V 👋
 
-**Electronics & Computer Engineering @ VIT Chennai** · Full-Stack Developer · AI Enthusiast
+**Electronics & Computer Engineering** · Full-Stack Developer · AI Enthusiast
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-vineethvgm.netlify.app-blue?style=flat-square&logo=netlify)](https://vineethvgm.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/vinvgm)
@@ -14,11 +14,10 @@
 
 ### About Me
 
-- 🎓 B.Tech in **Electronics and Computer Engineering** at VIT Chennai (2023–2027) — CGPA **9.65**
+- 🎓 B.Tech in **Electronics and Computer Engineering**
 - 🔭 Currently building full-stack dashboards and exploring **Cloud Ops & Generative AI**
 - 🧠 Interested in **Web Dev**, **Machine Learning**, **Embedded Systems**, and **GenAI**
 - 📜 Certified in **Generative AI using IBM Watsonx**
-- 🏆 Ranked **4th in department** (2024–25) | **2nd overall in school** in AISSCE 2023
 
 ---
 
