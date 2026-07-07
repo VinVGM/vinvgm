@@ -64,36 +64,38 @@
 ### 🚀 Featured Projects
 
 #### [Cyber-GM Dashboard](https://github.com/VinVGM/Cyber-GM)
-> High-performance cybersecurity ops dashboard for end-to-end vulnerability management
+> A high-performance Next.js cybersecurity operations dashboard for vulnerability management.
 
-- CRUD workflows with priority filters, search, and a team intelligence feed
-- JWT auth + Token Bucket rate limiting to defend against abuse and DDoS
-- Scalable Services/Repositories backend pattern with Zod validation
-- Automated email notifications (Resend API) with optimistic UI updates
+- End-to-end vulnerability management with CRUD workflows, priority filters, and search
+- Scalable backend architecture using Services/Repositories with Zod validation for safe data handling
+- JWT authentication and Token Bucket rate limiting to mitigate abuse and DDoS attempts
+- Team intelligence feed with optimistic UI updates and automated email notifications using Resend
 
-`Next.js 15` `TypeScript` `PostgreSQL` `Supabase` `JWT` `Tailwind CSS` `Framer Motion`
-
----
-
-#### [Airline-Ops CRUD Portal](https://github.com/VinVGM/Airline-Crew-and-Flight-Logistics-Database-System)
-> Full-stack dashboard for managing flights, crews, aircraft, airports, and schedules
-
-- Server-side pagination and search for scalability across large datasets
-- Supabase Auth with middleware-protected routes for secure sessions
-- Optimized PostgreSQL queries for fast data retrieval and manipulation
-
-`Next.js` `TypeScript` `Supabase` `PostgreSQL` `Tailwind CSS`
+`Next.js 15` `React` `TypeScript` `Tailwind CSS` `PostgreSQL (Supabase)` `JWT` `Resend API`
 
 ---
 
-#### [Quiz Master](https://github.com/VinVGM/Quiz-Maker-GenAI)
-> AI-powered app that generates MCQ quizzes from uploaded PDF notes
+#### [Pathrama-Up](https://github.com/VinVGM/Pathrama-Up)
+> A serverless cloud backup platform with secure ZIP storage, event-driven restore workflows, and subscription payments.
 
-- RAG + prompt engineering via IBM Cloud GenAI for high-quality question output
-- Real-time generation progress, live score tracking, and instant feedback
-- Full PDF-to-quiz pipeline with structured, contextually relevant MCQs
+- Built 13 Go Lambda functions leveraging S3 Glacier, reducing long-term backup costs by up to 80%
+- Developed a responsive Next.js 14 dashboard with shadcn/ui, Framer Motion, and real-time toast notifications
+- Integrated Razorpay subscriptions with HMAC verification and automated plan provisioning
+- Designed an event-driven restore pipeline using S3, EventBridge, Lambda, and SES, eliminating polling
 
-`React.js` `Python` `Flask` `IBM Cloud` `Tailwind CSS` `Vite`
+`Go` `AWS Lambda` `DynamoDB` `S3 Glacier` `API Gateway` `Cognito` `SES` `EventBridge` `Next.js` `TypeScript` `Tailwind CSS` `Razorpay`
+
+---
+
+#### [Smart Cloth Drying Time Predictor](https://github.com/VinVGM/Smart-Cloth-Drying-Time-Predictor)
+> IoT machine learning system for real-time cloth drying time prediction with live dashboard.
+
+- Built IoT pipeline: ESP32 sensors, AWS IoT Core MQTT, FastAPI, and Next.js dashboard
+- Compared five algorithms; Gradient Boosting achieved lowest MAE of 9.1 minutes
+- Engineered multi-stage adaptive predictor using rate-based extrapolation and logistic curve fitting
+- Implemented physics-guided data augmentation to generate synthetic training sessions
+
+`Python` `FastAPI` `scikit-learn` `ESP32` `AWS IoT Core` `MQTT/TLS` `Next.js` `React` `Tailwind CSS`
 
 ---
 
