@@ -5,7 +5,7 @@
 **Electronics & Computer Engineering** · Full-Stack Developer · AI Enthusiast
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-vineethvgm.netlify.app-blue?style=flat-square&logo=netlify)](https://vineethvgm.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/vinvgm)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/vineethvgm)
 [![Email](https://img.shields.io/badge/Email-vgmvineeth@gmail.com-EA4335?style=flat-square&logo=gmail)](mailto:vgmvineeth@gmail.com)
 
 </div>
