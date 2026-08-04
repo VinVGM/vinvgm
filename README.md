@@ -17,6 +17,8 @@
 - 🎓 B.Tech in **Electronics and Computer Engineering**
 - 🔭 Currently building full-stack dashboards and exploring **Cloud Ops & Generative AI**
 - 🧠 Interested in **Web Dev**, **Machine Learning**, **Embedded Systems**, and **GenAI**
+- 📜 **AWS Certified Solutions Architect- Associate (SAA-C03)** | Validated expertise in designing secure, scalable, and
+cost-optimized cloud architectures on AWS.
 - 📜 Certified in **Generative AI using IBM Watsonx**
 
 ---
